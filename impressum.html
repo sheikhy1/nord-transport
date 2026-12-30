@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Impressum – Nord Transport</title>
+<meta name="description" content="Impressum von Nord Transport">
+<meta name="theme-color" content="#1d1d1a">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://sheikhy1.github.io/nord-transport/impressum.html">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<style>
+@font-face{font-family:'Inter';src:url('fonts/inter-latin.woff') format('woff');font-weight:100 900;font-style:normal;font-display:swap}
+:root{
+  --bg:#1d1d1a;
+  --bg-2:#242420;
+  --card:#262622;
+  --line:rgba(255,255,255,.10);
+  --line-strong:rgba(255,255,255,.22);
+  --text:#f3f4f6;
+  --muted:#b9bcc2;
+  --blue:#8fb8f5;
+  --blue-deep:#2f6fe0;
+  --mint:#a9efc5;
+  --mint-ink:#0f2a1c;
+  --green:#8ccf7e;
+  --radius:22px;
+  --wrap:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  font-size:17px;
+  line-height:1.6;
+  overflow-x:hidden;
+}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 22px}
+.skip{position:absolute;left:-9999px;top:0;background:#fff;color:#000;padding:8px 12px;z-index:100}
+.skip:focus{left:8px;top:8px}
+
+/* Header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(29,29,26,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:84px}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none;min-width:0}
+.logo{flex:none;width:58px;height:58px;display:block}
+.brand-text{display:flex;flex-direction:column;line-height:1.2;min-width:0}
+.brand-name{font-weight:700;font-size:20px;white-space:nowrap}
+.brand-sub{color:var(--muted);font-size:15px;margin-top:3px}
+.nav{display:none;gap:28px}
+.nav a{text-decoration:none;color:#d7d9dd;font-weight:500;font-size:16px;padding:6px 0}
+.nav a:hover{color:#fff}
+.menu-btn{display:inline-flex;align-items:center;gap:10px;height:52px;padding:0 22px;border-radius:999px;border:1px solid var(--line-strong);background:rgba(255,255,255,.03);color:var(--text);font:inherit;font-weight:600;font-size:17px;cursor:pointer}
+.menu-btn .bars{display:inline-flex;flex-direction:column;gap:5px}
+.menu-btn .bars i{display:block;width:18px;height:2px;background:currentColor;border-radius:2px}
+.menu-panel{display:none;border-top:1px solid var(--line);background:var(--bg-2)}
+.menu-panel.open{display:block}
+.menu-panel ul{list-style:none;margin:0;padding:8px 22px 16px}
+.menu-panel a{display:block;padding:14px 0;text-decoration:none;font-weight:600;border-bottom:1px solid var(--line)}
+.menu-panel li:last-child a{border-bottom:0}
+
+/* Hero */
+.hero{padding:44px 0 28px}
+.kicker{display:flex;align-items:center;gap:12px;margin:0 0 22px;color:var(--blue);font-weight:600;font-size:14px;letter-spacing:.16em;text-transform:uppercase}
+.kicker::before{content:"";width:28px;height:2px;border-radius:2px;background:var(--blue);flex:none}
+h1{margin:0;font-weight:800;font-size:clamp(40px,11.2vw,50px);line-height:1.08;letter-spacing:-.02em}
+h1 .accent{color:var(--blue)}
+.underline{position:relative;display:inline-block;white-space:nowrap}
+.underline svg{position:absolute;left:-2%;bottom:-.22em;width:104%;height:.34em;overflow:visible}
+.lead{margin:30px 0 0;color:#c9ccd1;font-size:19px;line-height:1.65;max-width:36em}
+.cta{display:flex;flex-direction:column;gap:14px;margin-top:34px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:64px;padding:0 28px;border-radius:999px;font-weight:600;font-size:18px;text-decoration:none;white-space:nowrap;transition:transform .15s ease,filter .15s ease}
+.btn svg{width:22px;height:22px;flex:none}
+.btn-mint{background:var(--mint);color:var(--mint-ink)}
+.btn-mint:hover{filter:brightness(1.05)}
+.btn-outline{border:1.5px solid rgba(255,255,255,.75);color:var(--text);background:transparent}
+.btn-outline:hover{background:rgba(255,255,255,.06)}
+.btn:focus-visible,.menu-btn:focus-visible,a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.hero-media{margin:40px 0 0;border-radius:26px;overflow:hidden;border:1px solid var(--line);background:#2b2b27}
+.hero-media img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:50% 60%}
+.hero-copy{min-width:0}
+
+/* Sections */
+.section{padding:64px 0;border-top:1px solid var(--line)}
+.section-head{max-width:680px;margin-bottom:32px}
+.eyebrow{margin:0 0 10px;color:var(--blue);font-weight:600;font-size:13px;letter-spacing:.16em;text-transform:uppercase}
+h2{margin:0;font-size:clamp(30px,7vw,42px);line-height:1.15;letter-spacing:-.02em;font-weight:800}
+.section-head p{margin:14px 0 0;color:var(--muted);font-size:18px}
+
+.cards{display:grid;grid-template-columns:1fr;gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px}
+.icon{width:52px;height:52px;border-radius:14px;background:rgba(143,184,245,.12);display:grid;place-items:center;margin-bottom:18px;color:var(--blue)}
+.icon svg{width:28px;height:28px}
+.card h3{margin:0 0 8px;font-size:20px;font-weight:700}
+.card p{margin:0;color:var(--muted);font-size:16px}
+
+.why{display:grid;grid-template-columns:1fr;gap:14px;list-style:none;margin:0;padding:0}
+.why li{display:flex;gap:16px;align-items:flex-start;padding:20px;border-radius:18px;background:var(--bg-2);border:1px solid var(--line)}
+.check{flex:none;width:34px;height:34px;border-radius:50%;background:rgba(140,207,126,.16);color:var(--green);display:grid;place-items:center;margin-top:2px}
+.check svg{width:18px;height:18px}
+.why h3{margin:0 0 4px;font-size:18px;font-weight:700}
+.why p{margin:0;color:var(--muted);font-size:16px}
+
+.rating{display:grid;grid-template-columns:1fr;gap:18px}
+.rating-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:30px 26px;display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+.score{font-size:64px;font-weight:800;line-height:1;letter-spacing:-.03em}
+.stars{display:flex;gap:4px;color:#f5c451}
+.stars svg{width:24px;height:24px}
+.rating-meta{color:var(--muted);margin:0}
+.rating-note{background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);padding:26px;color:var(--muted)}
+.rating-note p{margin:0 0 16px}
+.text-link{color:var(--blue);font-weight:600;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.text-link:hover{text-decoration:underline}
+
+.contact{display:grid;grid-template-columns:1fr;gap:18px}
+.info{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:8px 24px}
+.info-row{display:grid;grid-template-columns:44px 1fr;gap:14px;padding:18px 0;border-bottom:1px solid var(--line);align-items:start}
+.info-row:last-child{border-bottom:0}
+.info-ico{width:44px;height:44px;border-radius:12px;background:rgba(143,184,245,.12);color:var(--blue);display:grid;place-items:center}
+.info-ico svg{width:22px;height:22px}
+.info-label{display:block;color:var(--muted);font-size:14px;margin-bottom:2px}
+.info-value{font-weight:600;font-size:17px;overflow-wrap:anywhere}
+.info-value a{text-decoration:none}
+.info-value a:hover{text-decoration:underline}
+.hours{margin:4px 0 0;padding:0;list-style:none;font-weight:500}
+.hours li{display:flex;justify-content:space-between;gap:16px;max-width:280px}
+.placeholder{display:inline-block;margin-top:4px;padding:2px 10px;border-radius:999px;border:1px dashed rgba(245,196,81,.7);color:#f5c451;font-size:14px;font-weight:600}
+.map{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:
+  linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px) 0 0/40px 40px,
+  linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px) 0 0/40px 40px,
+  #232a2e;min-height:280px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:28px;gap:12px;position:relative}
+.map .pin{width:56px;height:56px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--blue-deep);display:grid;place-items:center;box-shadow:0 10px 24px rgba(0,0,0,.35)}
+.map .pin svg{transform:rotate(45deg);width:26px;height:26px;color:#fff}
+.map strong{font-size:18px}
+.map span{color:var(--muted)}
+.contact-cta{display:flex;flex-direction:column;gap:12px;margin-top:18px}
+
+/* Footer */
+.site-footer{border-top:1px solid var(--line);padding:36px 0 40px;background:#191916}
+.footer-inner{display:flex;flex-direction:column;gap:18px}
+.footer-brand{display:flex;align-items:center;gap:12px}
+.footer-brand .logo{width:46px;height:46px}
+.footer-links{display:flex;flex-wrap:wrap;gap:8px 22px}
+.footer-links a{color:#d7d9dd;text-decoration:none}
+.footer-links a:hover{text-decoration:underline}
+.copyright{color:var(--muted);font-size:14px;margin:0}
+
+/* Legal pages */
+.legal{padding:48px 0 72px}
+.legal h1{font-size:clamp(34px,8vw,46px)}
+.legal h2{font-size:22px;margin:32px 0 8px;letter-spacing:0}
+.legal p{color:#c9ccd1;max-width:44em}
+.back{display:inline-flex;align-items:center;gap:8px;margin-bottom:24px;color:var(--blue);text-decoration:none;font-weight:600}
+
+@media (min-width:720px){
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .why{grid-template-columns:repeat(2,1fr)}
+  .rating{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
+  .contact{grid-template-columns:minmax(0,6fr) minmax(0,6fr)}
+  .cta{flex-direction:row;flex-wrap:wrap}
+  .cta .btn{flex:0 1 auto;min-width:250px}
+  .contact-cta{flex-direction:row;flex-wrap:wrap}
+  .footer-inner{flex-direction:row;align-items:center;justify-content:space-between}
+  .hero-media img{aspect-ratio:16/9}
+}
+@media (min-width:1024px){
+  body{font-size:18px}
+  .nav{display:flex}
+  .menu-btn{display:none}
+  .menu-panel{display:none !important}
+  .hero{padding:72px 0 56px}
+  .hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:56px;align-items:center}
+  h1{font-size:64px}
+  .lead{font-size:20px}
+  .hero-media{margin:0}
+  .hero-media img{aspect-ratio:4/5;object-position:50% 55%}
+  .section{padding:88px 0}
+  .cards{grid-template-columns:repeat(3,1fr)}
+  .why{grid-template-columns:repeat(2,1fr)}
+}
+.footer-sub{color:var(--muted);font-size:14px}
+.btn-sm{min-height:48px;font-size:16px}
+@media (max-width:480px){.site-header .btn-sm{display:none}}
+</style>
+</head>
+<body>
+
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="./" aria-label="Nord Transport – Startseite">
+      <img class="logo" src="logo.svg" width="58" height="58" alt="">
+      <span class="brand-text"><span class="brand-name">Nord Transport</span><span class="brand-sub">Hemelingen</span></span>
+    </a>
+    <a class="btn btn-outline btn-sm" href="./">Zur Startseite</a>
+  </div>
+
+</header>
+<main id="inhalt" class="legal">
+  <div class="wrap">
+    <a class="back" href="./">← Zurück zur Startseite</a>
+    <h1>Impressum</h1>
+
+<h2>Angaben gemäß § 5 DDG</h2>
+<p>Nord Transport<br>Inhaber: <span class="placeholder">[Name des Inhabers ergänzen]</span><br>Detmolder Str. 10<br>28207 Bremen</p>
+<h2>Kontakt</h2>
+<p>Telefon: <a href="tel:+4915757766667">01575&nbsp;7766667</a><br>E-Mail: <span class="placeholder">[E-Mail-Adresse ergänzen]</span></p>
+<h2>Umsatzsteuer-ID</h2>
+<p>Umsatzsteuer-Identifikationsnummer gemäß § 27a Umsatzsteuergesetz: <span class="placeholder">[USt-IdNr., falls vorhanden, ergänzen]</span></p>
+<h2>Registereintrag</h2>
+<p><span class="placeholder">[Registergericht und Registernummer ergänzen, falls eingetragen]</span></p>
+<h2>Verbraucherstreitbeilegung</h2>
+<p><span class="placeholder">[Angabe nach § 36 VSBG ergänzen, falls mehr als 10 Personen beschäftigt sind]</span></p>
+
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand"><img class="logo" src="logo.svg" width="58" height="58" alt=""><span><strong>Nord Transport</strong><br><span class="footer-sub">Kurier- &amp; Expressdienst · Bremen-Hemelingen</span></span></div>
+    <nav class="footer-links" aria-label="Rechtliches">
+      <a href="impressum.html">Impressum</a>
+      <a href="datenschutz.html">Datenschutz</a>
+    </nav>
+    <p class="copyright">© 2026 Nord Transport</p>
+  </div>
+</footer>
+</body>
+</html>

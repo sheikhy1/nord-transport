@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sheikhy1.github.io/nord-transport/sitemap.xml
